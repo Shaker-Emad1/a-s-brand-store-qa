@@ -7,7 +7,7 @@ filed as issues in this repository.
 | | |
 |---|---|
 | **Application under test** | [A.S Brand Store](https://a-s-brand-store-2vit.vercel.app) — watches and phone accessories, 144 products, cash-on-delivery checkout |
-| **Built by** | Shaker Emad (the store is my own project, so I could test it end to end without a client's staging environment) |
+| **Built by** | Shaker Emad (the store was built for a client, so I tested it against the live production site) |
 | **Defects filed** | [7 issues](https://github.com/Shaker-Emad1/a-s-brand-store-qa/issues) — 2 high, 2 medium, 3 low |
 | **Automated tests** | 35 Playwright tests, 35 green (30 pass + 5 that assert a known defect and are marked `test.fail()`) |
 | **Manual test cases** | 45 documented, 35 automated, 10 manual or explicitly out of scope |
